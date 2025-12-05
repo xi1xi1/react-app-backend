@@ -4,3 +4,14 @@ spring:
     url: jdbc:mysql://localhost:3306/quiz
     username: root
     password: 1581909616Zx
+logging:
+  level:
+    org.mybatis: DEBUG    # MyBatis 框架日志
+    java.sql: DEBUG    # JDBC 连接日志
+    java.sql.Statement: DEBUG    # SQL 语句日志
+    java.sql.PreparedStatement: DEBUG   # 参数绑定日志
+    java.sql.ResultSet: DEBUG   # 结果集日志
+
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
